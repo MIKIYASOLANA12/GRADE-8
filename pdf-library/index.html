@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 8 Textbook Library</title>
+<style>
+  :root {
+    --paper: #FBF8F2;
+    --ink: #1F2A24;
+    --moss: #3D5A45;
+    --clay: #B5654A;
+    --line: #D8D1C0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+  }
+  header {
+    padding: 48px 24px 32px;
+    border-bottom: 2px solid var(--line);
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header .eyebrow {
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--moss);
+    margin: 0 0 8px;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+  }
+  header p {
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    color: #5A5347;
+    font-size: 15px;
+    max-width: 56ch;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  ul.book-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.book-list li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  ul.book-list a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 18px;
+  }
+  ul.book-list a:hover,
+  ul.book-list a:focus-visible {
+    color: var(--clay);
+    text-decoration: underline;
+  }
+  .filename {
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    color: #8A8270;
+    white-space: nowrap;
+  }
+  footer {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: #8A8270;
+  }
+  .empty {
+    font-family: -apple-system, Helvetica, Arial, sans-serif;
+    color: #8A8270;
+    padding: 24px 0;
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Grade 8 &middot; Reference Set</p>
+  <h1>Textbook Library</h1>
+  <p>Direct links to each PDF below. Share this page's URL, or link to an individual book directly, so it can be opened and read.</p>
+</header>
+<main>
+  <ul class="book-list">
+    <!-- Add one <li> per book. Update the href to match the filename in /pdfs -->
+    <li>
+      <a href="pdfs/GRADE 8 MATHEMATICS.pdf">Mathematics — Grade 8</a>
+      <span class="filename">math-grade8.pdf</span>
+    </li>
+    <li>
+      <a href="pdfs/GRADE 8 GENERAL SCIENCE.pdf">General Science — Grade 8</a>
+      <span class="filename">General Science-grade8.pdf</span>
+    </li>
+    <li>
+      <a href="pdfs/GRADE 8 ENGLISH.pdf">English — Grade 8</a>
+      <span class="filename">english-grade8.pdf</span>
+    </li>
+ <li>
+      <a href="pdfs/GRADE 8 IT.pdf">ICT — Grade 8</a>
+      <span class="filename">ICT-grade8.pdf</span>
+    </li>
+     <li>
+      <a href="pdfs/GRADE 8 PVA.pdf">PVA— Grade 8</a>
+      <span class="filename">PVA grade8.pdf</span>
+    </li>
+     <li>
+      <a href="pdfs/CTE-garde8.pdf">CTE— Grade 8</a>
+      <span class="filename">CTE-grade8.pdf</span>
+    </li>
+     <li>
+      <a href="pdfs/GRADE 8 CIVIC.pdf">CIVIC— Grade 8</a>
+      <span class="filename">CIVIC-grade8.pdf</span>
+    </li>    
+  </ul>
+</main>
+<footer>
+  Hosted as a static page. Add new PDFs to the /pdfs folder and a matching line above.
+</footer>
+</body>
+</html>
